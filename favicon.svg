@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tk" x1="5" y1="4" x2="35" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7B54" />
+      <stop offset="52%" stop-color="#FF3864" />
+      <stop offset="100%" stop-color="#C9184A" />
+    </linearGradient>
+    <linearGradient id="sh" x1="12" y1="5" x2="22" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <mask id="mtk">
+      <rect width="40" height="40" fill="black" />
+      <g transform="rotate(-6 20 20)">
+        <rect x="4.5" y="5.5" width="31" height="29" rx="9.5" fill="white" />
+        <circle cx="4.5" cy="20" r="3.1" fill="black" />
+        <circle cx="35.5" cy="20" r="3.1" fill="black" />
+      </g>
+    </mask>
+  </defs>
+  <rect width="40" height="40" fill="url(#tk)" mask="url(#mtk)" />
+  <g mask="url(#mtk)">
+    <ellipse cx="18" cy="9.5" rx="12" ry="4.5" transform="rotate(-6 18 9.5)" fill="url(#sh)" />
+  </g>
+  <g transform="rotate(-6 20 20)">
+    <path d="M13.0 14.0L19.5 26.8C19.9 27.7 21.2 27.7 21.6 26.8L26.5 16.2" stroke="#FFFDF9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="28.2" cy="10.8" r="2.2" fill="#FFE66D" />
+  </g>
+</svg>
